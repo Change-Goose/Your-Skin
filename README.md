@@ -6,4 +6,4 @@ And you have you own skin in Luanti,if you put the png in the file ~/.minetest/m
 
 And you can have animated Skins!
 
-Developement and Realising at the 01.09.2026 in Germany
+Developement and Realising at the 01.09.2026 in Germany woth Help from Google Gemini
